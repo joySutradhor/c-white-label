@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* Position the dots at the bottom of the image */
+.custom-slick-dots .slick-dots {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+/* Style the default dots */
+.custom-slick-dots .slick-dots li button:before {
+  color:#ffffff;
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+/* Active dot */
+.custom-slick-dots .slick-dots li.slick-active button:before {
+  color: #E12026;
+  opacity: 1;
+}
+
+
+

@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@layer utilities {
+  .centerLink {
+    @apply flex justify-start md:justify-center;
+  }
+  .footerLogo {
+    @apply w-[140px] lg:w-[205px] h-auto object-cover;
+  }
+  .footer_content{
+    @apply py-[50px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4  gap-10 ;
+  }
+  .link_heding{
+    @apply  font-[400] text-[20px] lg:text-[24px] xl:text-[32px] mb-4 lg:mb-6;
+  }
+  .footer_ul{
+    @apply space-y-2;
+  }
+  .footer_li{
+    @apply font-bold hover:underline text-[14px] xl:text-[16px];
+  }
+  .footer_social{
+   @apply flex gap-4 mt-6 text-[20px] lg:text-[24px];
+  }
+  .footer_ph{
+    @apply mt-6 text-[14px] xl:text-[16px] font-medium;
+  }
+  .footer_email{
+    @apply text-[14px] xl:text-[16px] font-medium;
+  }
+  .family_text{
+    @apply text-[14px] xl:text-[16px] font-medium mb-6;
+  }
+  .label_text{
+    @apply text-[13px] xl:text-[15px] font-normal text-gray-800;
+  }
+  
+}

@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "EthosNova";
+  src: url("/fonts/EthosNova-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Urbanist";
+  src: url("/fonts/Urbanist-Bold.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer utilities {
+  .font-Urbanist {
+    font-family: "Urbanist", sans-serif;
+  }
+  .font-ethos {
+    font-family: "EthosNova", sans-serif;
+  }
+
+  .white-l-container {
+    @apply px-4 md:px-6 xl:px-[100px] mt-[50px] xl:mt-[120px] 2xl:mt-[150px];
+  }
+  .heding {
+    font-family: "Urbanist";
+    font-weight: 550;
+    @apply text-3xl md:text-4xl lg:text-[50px] xl:text-[60px] leading-tight pb-6;
+  }
+  .ptext {
+    font-family: "EthosNova";
+    font-weight: 850;
+    @apply text-[16px] font-normal tracking-normal leading-[1.5];
+  }
+  .btn {
+    @apply px-[20px] py-[12px] lg:px-[10px] lg:py-[8px] xl:px-[20px] xl:py-[12px];
+  }
+  .btn-primary {
+    font-family: "Urbanist";
+    @apply border-2 border-black bg-transparent text-black text-[16px] lg:text-[14px] xl:text-[16px] font-normal rounded-lg hover:bg-black hover:text-white transition-all duration-300 ease-in-out cursor-pointer;
+  }
+  .btn-secondary {
+    font-family: "Urbanist";
+    @apply border-2 border-[#E12026] bg-[#E12026] text-white text-[16px] lg:text-[14px] xl:text-[16px] font-normal rounded-lg hover:bg-[#ff0008] hover:border-[#ff0008] transition-all duration-300 ease-in-out cursor-pointer;
+  }
+  .btn-primary2 {
+    font-family: "Urbanist";
+    @apply border-2 border-white bg-transparent text-white text-[16px] lg:text-[14px] xl:text-[16px] font-normal rounded-lg hover:bg-white hover:text-[#ff0008] transition-all duration-300 ease-in-out cursor-pointer;
+  }
+  .btn-primary3 {
+    font-family: "Urbanist";
+    @apply border-2 border-white bg-white text-black text-[16px] lg:text-[14px] xl:text-[16px] font-normal rounded-lg hover:bg-[#ff0008] hover:border-[#ff0008] hover:text-white transition-all duration-300 ease-in-out cursor-pointer;
+  }
+}

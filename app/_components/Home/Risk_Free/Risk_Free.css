@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .wrapper {
+    @apply bg-[#E61F26] text-white px-4 py-10 sm:py-14 md:py-20;
+  }
+
+  .container {
+    @apply 2xl:max-w-5xl lg:max-w-4xl xl:max-w-6xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-2;
+  }
+
+  .textSection {
+    @apply w-full lg:w-1/2 text-center lg:text-left;
+  }
+
+  .textWrapper {
+    @apply space-y-8 lg:space-y-12; /* 👈 gap between heading, paragraph, button */
+  }
+
+  .heading {
+    @apply text-2xl sm:text-3xl md:text-4xl font-bold;
+  }
+
+  .paragraph {
+    @apply  sm:text-base  md:text-lg text-white/90 font-light leading-relaxed;
+  }
+
+  .button {
+    @apply bg-white text-black font-semibold px-6 py-2 rounded-full hover:bg-black hover:text-white transition duration-300;
+  }
+
+  .imageSection {
+    @apply w-full lg:w-1/2 flex justify-center lg:justify-end;
+  }
+
+  .image {
+    @apply object-contain max-w-[30%] sm:max-w-[70%] lg:max-w-[50%];
+  }
+}
